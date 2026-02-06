@@ -2,23 +2,49 @@
 
 A modern web-based weather app prototype designed to mimic a mobile application interface. Built with React, TypeScript, Vite, and Tailwind CSS.
 
+## Quick Start
+
+**First time setup:**
+1. **Install Node.js**: Download the LTS version from [nodejs.org](https://nodejs.org/)
+   - Choose the macOS installer (.pkg file)
+   - Run the installer and follow the prompts
+   - Restart your terminal after installation
+2. **Verify installation**: Open terminal and run:
+   ```bash
+   node --version
+   npm --version
+   ```
+   Both should show version numbers (e.g., v20.x.x)
+3. **Install dependencies**: In terminal, navigate to this directory and run:
+   ```bash
+   cd "/Users/andrea/Documents/Weather app"
+   npm install
+   ```
+4. **Start the app**:
+   ```bash
+   npm run dev
+   ```
+5. **Open your browser** to the URL shown (usually `http://localhost:5173`)
+
 ## Prerequisites
 
-- Node.js (v18 or higher recommended)
-- pnpm (install with `npm install -g pnpm` or `curl -fsSL https://get.pnpm.io/install.sh | sh -`)
+- **Node.js** (v18 or higher recommended)
+  - Download from [nodejs.org](https://nodejs.org/) - choose the macOS installer
+  - After installation, restart your terminal
+  - Verify installation: `node --version` and `npm --version`
 
 ## Installation
 
 1. Install dependencies:
 ```bash
-pnpm install
+npm install
 ```
 
 ## Development
 
 Start the development server:
 ```bash
-pnpm dev
+npm run dev
 ```
 
 The app will be available at `http://localhost:5173` (or the next available port).
@@ -27,12 +53,12 @@ The app will be available at `http://localhost:5173` (or the next available port
 
 Build for production:
 ```bash
-pnpm build
+npm run build
 ```
 
 Preview the production build:
 ```bash
-pnpm preview
+npm run preview
 ```
 
 ## Project Structure
